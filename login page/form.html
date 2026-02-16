@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Registration form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div>
+    <h1>Logo</h1>
+  </div>
+  
+  <div class="one">
+    <a class="home" href="./index.html">Home</a>
+    <div>About</div>
+    <div>Services</div>
+    <div>Contact</div>
+    <div><a href="https://login-form-work-1.netlify.app/" target="_blank">
+        <button class="two">Login</button></a></div>
+      </div>
+    <a href="./index.html"></a>
+
+
+
+
+  <form action="#" method="post" enctype="multipart/form-data">
+    <table border="3" cellpadding="4" cellspacing="0" align="center">
+      <!-- First name -->
+      <tr>
+        <td>Enter your first name</td>
+        <td><input type="text" name="firstname" placeholder="enter your first name"></td>
+      </tr>
+
+      <!-- Last name -->
+      <tr>
+        <td>Enter your last name</td>
+        <td><input type="text" name="lastname" placeholder="enter your last name"></td>
+      </tr>
+
+      <!-- Password -->
+      <tr>
+        <td>Enter your password</td>
+        <td><input type="password" name="password"></td>
+      </tr>
+
+      <!-- Re-enter password -->
+      <tr>
+        <td>ReEnter your password</td>
+        <td><input type="password" name="password2"></td>
+      </tr>
+
+      <!-- Email -->
+      <tr>
+        <td>Enter your email</td>
+        <td><input type="email" name="email" placeholder="example@mail.com"></td>
+      </tr>
+
+      <!-- Mobile -->
+      <tr>
+        <td>Enter your mobile</td>
+        <td><input type="tel" name="mobile" pattern="[0-9+()-\s]{6,}" placeholder="e.g. +92300XXXXXXX"></td>
+      </tr>
+
+      <!-- Address (textarea spans second column height) -->
+      <tr>
+        <td valign="top">Enter your address</td>
+        <td><textarea name="address" rows="6" cols="40" placeholder="Enter your address here"></textarea></td>
+      </tr>
+
+      <!-- Gender radio buttons -->
+      <tr>
+        <td>Select your gender</td>
+        <td>
+          <label><input type="radio" name="gender" value="male"> male</label>
+          <label><input type="radio" name="gender" value="female"> female</label>
+          <label><input type="radio" name="gender" value="other"> other</label>
+        </td>
+      </tr>
+
+      <!-- Hobbies checkboxes -->
+      <tr>
+        <td>Select your hobbies</td>
+        <td>
+          <label><input type="checkbox" name="hobby" value="hobby1"> hobby1</label>
+          <label><input type="checkbox" name="hobby" value="hobby2"> hobby2</label>
+          <label><input type="checkbox" name="hobby" value="hobby3"> hobby3</label>
+        </td>
+      </tr>
+
+      <!-- DOB -->
+      <tr>
+        <td>Select your DOB</td>
+        <td><input type="date" name="dob"></td>
+      </tr>
+
+      <!-- Country select -->
+      <tr>
+        <td>Select your Country</td>
+        <td>
+          <select name="country">
+            <option value="">Select your country</option>
+            <option>Pakistan</option>
+            <option>India</option>
+            <option>United Kingdom</option>
+            <option>United States</option>
+            <option>Other</option>
+          </select>
+        </td>
+      </tr>
+
+      <!-- Upload pic -->
+      <tr>
+        <td>Upload your pic</td>
+        <td><input type="file" name="picture" accept="image/*"></td>
+      </tr>
+
+      <!-- Buttons -->
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Save My Data">
+          <input type="reset" value="Reset Data">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+
+</html>
